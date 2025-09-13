@@ -15,7 +15,7 @@ app.use(
   cors({
     origin: [
       "http://localhost:5173",
-      "https://book-app-frontend-sepia-three.vercel.app/",
+      "https://book-app-frontend-sepia-three.vercel.app",
     ],
     credentials: true,
   })
